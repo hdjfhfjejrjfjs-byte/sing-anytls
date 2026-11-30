@@ -1,0 +1,20 @@
+[package]
+name = "sing-anytls"
+version = "0.2.0"
+edition = "2024"
+description = "Pure-Rust Tokio async AnyTLS v2 multiplexed padding transport & protocol crate"
+license = "MIT"
+
+[dependencies]
+sing = { git = "https://github.com/hdjfhfjejrjfjs-byte/sing.git", branch = "v5" }
+async-trait = "0.1"
+hex = "0.4"
+md-5 = "0.10"
+parking_lot = "0.12"
+rand = "0.8"
+sha2 = "0.10"
+tokio = { version = "1.43", features = ["rt", "net", "sync", "time", "io-util", "macros"] }
+
+[dev-dependencies]
+rcgen = "0.13"
+tokio = { version = "1.43", features = ["full", "test-util"] }
